@@ -10,6 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-riyayadavofficial27%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riyayadavofficial27@gmail.com)
 [![Forecasting App](https://img.shields.io/badge/Live%20Demo-Demand%20Forecasting-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://qcommerce-demand-riya.streamlit.app)
 [![Olist App](https://img.shields.io/badge/Live%20Demo-Late%20Delivery%20Risk-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://olist-late-delivery-riya.streamlit.app)
+[![Learn Data Science with Fun](https://img.shields.io/badge/Live%20Website-Learn%20Data%20Science%20with%20Fun-00AD9F?style=for-the-badge&logo=netlify&logoColor=white)](https://learn-ds-with-fun.netlify.app)
 
 </div>
 
@@ -65,6 +66,12 @@
 `SQL Server` `Power BI` `DAX` `Excel`
 - Analyzed **65.75K orders** ($36.78M revenue) and built **4 Power BI dashboards** for delivery, market, customer and profitability analysis
 - Found that **54.82% of orders were delivered late**, flagged the highest-risk regions (**56–58% late rate**), and recommended judging shipping modes by **late-delivery rate, not late-order count**
+
+#### 🌳 [Learn Data Science with Fun](https://github.com/Riya-Yadav-Tech/learn-data-science-with-fun) · [🔗 Live Website](https://learn-ds-with-fun.netlify.app)
+`HTML` `CSS` `JavaScript` `Firebase` `Netlify`
+- Interactive website to learn or revise Machine Learning and Deep Learning in **simple English**, covering **33 ML models** and **9 deep learning networks**
+- Every model has short notes, Python code to copy, interview questions and a **live playground** where moving the sliders changes the result
+- Quizzes, flashcards and **"pick the right model" challenges**, with a dashboard that tracks progress on phone and laptop
 
 ---
 
